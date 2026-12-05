@@ -1,0 +1,37 @@
+{
+  "name": "afterdrop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Afterdrop: the report card for every major Solana airdrop, built on CoinGecko data and Solana mainnet reads",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "report": "tsx scripts/report.ts"
+  },
+  "dependencies": {
+    "@wallet-standard/app": "^1.1.0",
+    "@wallet-standard/base": "^1.1.1",
+    "bs58": "^6.0.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
