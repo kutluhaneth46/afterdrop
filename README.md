@@ -10,7 +10,7 @@ I built Afterdrop for the Long Tail hackathon by CoinGecko API and Superteam, An
 
 ## Demo video
 
-DEMO_VIDEO_LINE
+In under two minutes I walk through the report card, a token page with its teacher's comment and onchain checks, the airdrop curve, a wallet report card read from Solana mainnet, the press kit and the language switch. The narration and the English subtitles are mine, and the quiet background music is an original pad I generated for the video. The video link is in my hackathon submission.
 
 ## The question nobody answers
 
@@ -20,7 +20,7 @@ Afterdrop answers that with one fair test and turns the answer into things peopl
 
 ## What it found on 5 December 2026
 
-Numbers are recomputed from live data on every refresh, so the site will move with the market. On the day I finished the build:
+Numbers are recomputed from CoinGecko data every 30 minutes, so the site will move with the market. On the day I finished the build:
 
 * Only **2 of 25** major Solana airdrops traded above their first daily close, and only **3 of 25** beat simply holding SOL from the same day.
 * The median airdrop was **−92%** from its first close and **−86%** against SOL.
@@ -49,6 +49,8 @@ The site is available in English, Turkish, Spanish, French, Russian, Chinese, Ar
 ![Token page](docs/token.png)
 
 ![Airdrop curve](docs/curve.png)
+
+![Wallet report card](docs/wallet.png)
 
 ## How the grade works
 
