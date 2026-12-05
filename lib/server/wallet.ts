@@ -113,6 +113,10 @@ export async function walletCard(address: string, report: Report, sig?: string |
       grade: tok.grade,
     });
   }
+  // dust left behind after a sale is not a holding
+  const kept = holdings.filter((h) => Math.max(h.valueNow, h.valueFirst, h.valueAth) >= 0.01);
+  holdings.length = 0;
+  holdings.push(...kept);
   holdings.sort((x, y) => y.valueFirst - x.valueFirst);
   const totals = holdings.reduce(
     (s, h) => ({ now: s.now + h.valueNow, first: s.first + h.valueFirst, ath: s.ath + h.valueAth, solAlt: s.solAlt + h.valueSolAlt }),

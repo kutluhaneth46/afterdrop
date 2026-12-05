@@ -29,5 +29,5 @@ const RTL = /[\u0590-\u08ff]/;
 /** Fills {placeholders}. In right to left text each value is bidi isolated so prices like $0.66 keep their order. */
 export function f(s: string, vars: Record<string, string | number>): string {
   const iso = RTL.test(s);
-  return s.replace(/\{(\w+)\}/g, (_, k) => (k in vars ? (iso ? `\u2066${vars[k]}\u2069` : String(vars[k])) : `{${k}}`));
+  return s.replace(/\{(\w+)\}/g, (_, k) => (k in vars ? (iso ? `\u2068${vars[k]}\u2069` : String(vars[k])) : `{${k}}`));
 }
