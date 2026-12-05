@@ -112,7 +112,7 @@ export function WalletView() {
       </div>
       <div className="sheet wallet-box">
         {account ? (
-          <div className="row" style={{ alignItems: "center" }}>
+          <div className="wrow" style={{ alignItems: "center" }}>
             <span className="stamp">{t.wallet.connected}: {shortAddr(account.address)}</span>
             <button className="button small" onClick={async () => { if (wallet) await disconnect(wallet).catch(() => {}); setWallet(null); setAccount(null); }}>{t.wallet.disconnect}</button>
           </div>
@@ -129,7 +129,7 @@ export function WalletView() {
           <p className="msg">{t.wallet.noWallet}</p>
         )}
         <label className="dim small" htmlFor="addr">{t.wallet.paste}</label>
-        <form className="row" onSubmit={(e) => { e.preventDefault(); setSig(null); go(input.trim()); }}>
+        <form className="wrow" onSubmit={(e) => { e.preventDefault(); setSig(null); go(input.trim()); }}>
           <input id="addr" type="text" value={input} onChange={(e) => setInput(e.target.value)} placeholder="9WzD…AWWM" spellCheck={false} autoComplete="off" />
           <button type="submit" className="button primary">{t.wallet.check}</button>
           <button type="button" className="button" onClick={() => { setInput(SAMPLE); setSig(null); go(SAMPLE); }}>{t.wallet.sample}</button>

@@ -61,7 +61,7 @@ export function ReportView({ r }: { r: Report }) {
                       <span>{x.symbol}<small>{x.name}</small></span>
                     </Link>
                   </td>
-                  <td className="small">{dateFmt(x.dayOneDate, lang)}</td>
+                  <td className="small nowrap">{dateFmt(x.dayOneDate, lang)}</td>
                   <td className="num">{price(x.dayOne, lang)}</td>
                   <td className="num">{price(x.now, lang)}</td>
                   <td className={`num ${x.ret < 0 ? "neg" : "pos"}`}>{pct(x.ret)}</td>

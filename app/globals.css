@@ -166,8 +166,8 @@ pre.code, textarea.code { width: 100%; font-family: var(--f-mono), monospace; fo
 /* Wallet */
 .wallet-box { display: grid; gap: 1rem; }
 .wallet-box input[type="text"] { background: #fff; border: 1px solid rgba(31, 42, 68, 0.3); border-radius: 4px; color: var(--ink); font-family: var(--f-mono), monospace; height: 2.9rem; padding: 0 0.8rem; }
-.wallet-box .row { display: flex; gap: 0.6rem; flex-wrap: wrap; }
-.wallet-box .row input { flex: 1; min-width: 240px; }
+.wallet-box .wrow { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.wallet-box .wrow input { flex: 1; min-width: 240px; }
 .wallet-list { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 .wallet-list button img { width: 20px; height: 20px; vertical-align: middle; margin-inline-end: 0.4rem; }
 .msg { padding: 0.8rem 1rem; border-left: 3px solid var(--blue); background: rgba(43, 76, 155, 0.06); margin: 0.5rem 0; }
@@ -205,3 +205,7 @@ body.embed-body { background: var(--card); }
 svg { direction: ltr; unicode-bidi: isolate; }
 [dir="rtl"] * { letter-spacing: 0 !important; }
 [dir="rtl"] code, [dir="rtl"] pre { direction: ltr; unicode-bidi: isolate; text-align: left; }
+.nowrap { white-space: nowrap; }
+table.card td.num { white-space: nowrap; }
+.spotlight .image .demo-card img, .spotlight .image .demo-card .tok img { position: static !important; width: 26px !important; height: 26px !important; min-width: 0 !important; min-height: 0 !important; object-fit: contain !important; transform: none !important; border-radius: 50%; display: inline-block; }
+.spotlight .image .demo-card { position: relative; margin: 2rem; }
